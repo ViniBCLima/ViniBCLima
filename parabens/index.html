@@ -175,7 +175,7 @@ p{margin:0 0 14px}
 .sheet .c1{top:-18px;left:-18px}.sheet .c2{bottom:-20px;right:-16px;animation-direction:reverse}
 .sheet>*:not(.cn){opacity:0}
 .modal.open .sheet>*:not(.cn){animation:rise .8s cubic-bezier(.2,.8,.2,1) forwards}
-.modal.open .sheet>:nth-child(3){animation-delay:.5s}.modal.open .sheet>:nth-child(4){animation-delay:.7s}.modal.open .sheet>:nth-child(5){animation-delay:.9s}.modal.open .sheet>:nth-child(6){animation-delay:1.1s}.modal.open .sheet>:nth-child(7){animation-delay:1.4s}.modal.open .sheet>:nth-child(8){animation-delay:1.9s}.modal.open .sheet>:nth-child(9){animation-delay:2.2s}
+.modal.open .sheet>:nth-child(3){animation-delay:.5s}.modal.open .sheet>:nth-child(4){animation-delay:.7s}.modal.open .sheet>:nth-child(5){animation-delay:.9s}.modal.open .sheet>:nth-child(6){animation-delay:1.1s}.modal.open .sheet>:nth-child(7){animation-delay:1.4s}.modal.open .sheet>:nth-child(8){animation-delay:1.9s}.modal.open .sheet>:nth-child(9){animation-delay:2.4s}.modal.open .sheet>:nth-child(10){animation-delay:2.7s}
 .sup{font-size:54px;color:var(--rose);margin:0 0 6px}
 .mt{color:var(--soft);font-size:16.5px}
 .amt{font:500 clamp(64px,19vw,88px)/1 "Cormorant Garamond",serif;margin:10px 0 2px;white-space:nowrap;background:linear-gradient(120deg,#8E3B52,#C9748A 45%,#C9A25E);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -184,7 +184,14 @@ p{margin:0 0 14px}
 .chips span{padding:7px 14px;border-radius:999px;background:var(--bg2);font-size:14.5px;color:var(--ink)}
 .love{font:italic 400 23px/1.35 "Cormorant Garamond",serif;margin:4px 0 8px}
 .mi{display:inline-block;white-space:nowrap;font:500 clamp(24px,7.2vw,36px)/1.1 "Cormorant Garamond",serif;font-style:normal;margin-top:8px;background:linear-gradient(transparent 62%,var(--blush) 62%) no-repeat 0 0/0% 100%;transition:background-size 1.2s .1s cubic-bezier(.2,.8,.2,1)}
-.modal.open .mi{background-size:100% 100%;transition-delay:2.4s}
+.modal.open .mi{background-size:100% 100%;transition-delay:2.9s}
+.trip{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;margin:2px auto 20px;padding:12px 16px;max-width:340px;border:1.5px dashed rgba(176,81,106,.45);border-radius:18px;background:linear-gradient(120deg,#FFF6F7,#FBEFE6)}
+.trip svg{width:26px;height:26px;flex:none;color:var(--rose);animation:fly 3s ease-in-out infinite}
+.trip b{font:italic 500 clamp(20px,5.7vw,26px)/1.15 "Cormorant Garamond",serif;background:linear-gradient(90deg,#8E3B52,#C9748A,#C9A25E,#8E3B52) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 4s linear infinite}
+.modal.open .trip b{animation:sheen 4s linear infinite,unveil 1.4s cubic-bezier(.2,.8,.2,1) 2.1s both}
+@keyframes sheen{to{background-position:300% 0}}
+@keyframes unveil{from{filter:blur(10px);letter-spacing:.2em}to{filter:none;letter-spacing:0}}
+@keyframes fly{50%{transform:translate(4px,-5px) rotate(-8deg)}}
 .acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}
 .btn{min-height:46px;padding:12px 20px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Jost,sans-serif;cursor:pointer}
 .btn.pri{background:var(--rose);border-color:var(--rose);color:#fff}
@@ -395,6 +402,7 @@ footer svg{width:26px;height:26px;margin:18px auto 0;animation:beat 1.6s ease-in
     <div class="amt"><small>R$</small><span id="num">0</span></div>
     <p class="mt">simbolizando suas</p>
     <div class="chips"><span>Flores</span><span>Chocolates</span><span>Maquiagens</span><span>e o amor que tenho por você</span></div>
+    <div class="trip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.5 2.8 10.7c-.8.3-.8 1.4 0 1.7l6.2 2.3 2.3 6.2c.3.8 1.4.8 1.7 0l7.2-18.7c.2-.5-.3-1-.7-.7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 14.7 21.5 3.5" stroke="currentColor" stroke-width="1.6"/></svg><b>e uma viagem misteriosa</b></div>
     <p class="love">Te amo infelizmente infinito, e você vai conquistar o<br><span class="mi">MUITO INTEIRINHO!!!</span></p>
     <div class="acts"><button class="btn pri" id="more" type="button">Mais flores, por favor</button><button class="btn" id="shut" type="button">Fechar</button></div>
   </div>
